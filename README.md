@@ -1,14 +1,7 @@
 # Error Boundaries in React
 
-A social media dashboard demo that shows how React Error Boundaries prevent a single crashing widget from taking down your entire app.
-
-## What This Does
-
-- Builds a dashboard with three widgets: News Feed, Weather Widget, and Trending Topics
-- The Weather Widget can simulate a server crash (corrupted data causing a JS error)
-- An **Error Boundary** (class component) wraps each widget individually
-- When the Weather Widget crashes, only that widget shows a fallback UI — the rest of the dashboard stays fully functional
-
+A social media dashboard demo that shows how React Error Boundaries prevent a single crashing widget from taking down your entire app. Building an Application Safety Net with Error Boundaries in React
+https://youtu.be/GjlmF6BpWpQ
 ## Key Concepts
 
 | Concept | File |
